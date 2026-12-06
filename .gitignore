@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Downloaded PDFs (the manifest + download script make them reproducible)
+data/raw/
+
+# DuckDB warehouse files (rebuilt by the pipeline)
+*.duckdb
+*.duckdb.wal
+
+# dbt build output
+transform/target/
+transform/dbt_packages/
+transform/logs/
+
+# Evidence dashboard
+dashboard/node_modules/
+dashboard/build/
+dashboard/.evidence/
+
+# OS / editor
+.DS_Store
+.vscode/
