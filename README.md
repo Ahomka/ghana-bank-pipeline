@@ -6,7 +6,7 @@ An end-to-end data pipeline that turns Ghanaian universal banks' financial state
 
 ## Why I built this
 
-This project combines my Stanbic Data & Analytics experience, is built using data collected from my undergraduate thesis on Mobile Money Interoperability. It combines in my general interest in fintech with a practical data engineering project.This project posed a unique problem as data was locked in PDFs.
+This project combines my Stanbic Data & Analytics experience with data collected for my undergraduate thesis on mobile money interoperability. It also brings together my general interest in fintech and a practical data engineering project. This project posed a unique problem, as the data was locked in PDFs.
 
 **Questions this project answers:**
 
