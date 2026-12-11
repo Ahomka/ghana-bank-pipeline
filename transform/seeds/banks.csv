@@ -1,0 +1,11 @@
+bank_id,bank_name,gse_ticker,listed_on_gse,ownership_type
+gcb,GCB Bank PLC,GCB,true,state
+ecobank_gh,Ecobank Ghana PLC,EGH,true,foreign
+scb_gh,Standard Chartered Bank Ghana PLC,SCB,true,foreign
+sg_gh,Societe Generale Ghana PLC,SOGEGH,true,foreign
+calbank,CalBank PLC,CAL,true,domestic
+adb,Agricultural Development Bank PLC,ADB,true,state
+access_gh,Access Bank (Ghana) PLC,ACCESS,true,foreign
+republic_gh,Republic Bank (Ghana) PLC,RBGH,true,foreign
+stanbic_gh,Stanbic Bank Ghana Limited,,false,foreign
+absa_gh,Absa Bank Ghana Limited,,false,foreign

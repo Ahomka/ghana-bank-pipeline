@@ -1,0 +1,17 @@
+version: 2
+
+seeds:
+  - name: banks
+    description: "The universal banks tracked in this project, one row per bank."
+    columns:
+      - name: bank_id
+        description: "Short unique ID for each bank."
+        data_tests:
+          - unique
+          - not_null
+      - name: ownership_type
+        description: "domestic, foreign or state."
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['domestic', 'foreign', 'state']
