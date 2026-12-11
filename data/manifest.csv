@@ -1,0 +1,91 @@
+bank_id,fiscal_year,report_type,source,url,status,checked_on,notes
+gcb,2017,,,,missing,,
+gcb,2018,,,,missing,,
+gcb,2019,,,,missing,,
+gcb,2020,,,,missing,,2020 figures appear as comparatives in the 2021 summary
+gcb,2021,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2022/03/PR-061-GCB-SUMMARY-CONSOLIDATED-AND-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-31-DECEMBER-2021.pdf,found,,
+gcb,2022,annual_report,gse,https://gse.com.gh/wp-content/uploads/2023/07/PR-220-GCB-BANK-PLC-2022-ANNUAL-REPORTS-2.pdf,found,,The -1 file is only the press release cover; -2 is the report
+gcb,2023,,,,missing,,2023 figures appear as comparatives in the 2024 summary
+gcb,2024,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-073-GCB-BANK-PLC-SUMMARY-CONSOLIDATED-AND-SEPARATE-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-20242.pdf,found,2026-12-11,
+gcb,2025,,,,missing,,
+ecobank_gh,2017,,,,missing,,
+ecobank_gh,2018,,,,missing,,
+ecobank_gh,2019,,,,missing,,
+ecobank_gh,2020,,,,missing,,2020 figures appear as comparatives in the 2021 summary
+ecobank_gh,2021,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2022/03/PR-071-ECOBANK-GHANA-PLC-SUMMARY-SEPARATE-AND-CONSOLIDATED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-31-DECEMBER-2021.pdf,found,,
+ecobank_gh,2022,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2023/05/PR-122-ECOBANK-GHANA-PLC-SUMMARY-CONSOLIDATED-AND-SEPARETE-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-2022-2.pdf,found,,
+ecobank_gh,2023,,,,missing,,Do not use Ecobank Transnational (ETI) files; that is the parent group
+ecobank_gh,2024,,,,missing,,Do not use Ecobank Transnational (ETI) files; that is the parent group
+ecobank_gh,2025,,,,missing,,
+scb_gh,2017,annual_report,scb_website,https://www.sc.com/global/av/gh-limited-annual-report.pdf,found,,
+scb_gh,2018,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2019/02/PR-057-SCB-Audited-Consolidated-Financial-Statements-for-the-year-ended-Dec-2018.pdf,found,,Condensed audited statements; includes 2017 comparatives
+scb_gh,2019,,,,missing,,
+scb_gh,2020,,,,missing,,
+scb_gh,2021,,,,missing,,
+scb_gh,2022,audited_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-114-STANDARD-CHARTERED-BANK-GHANA-PLC-AUDITED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-202211.pdf,to_check,,Link listed on the GSE page; contents not yet confirmed
+scb_gh,2023,annual_report,gse,https://gse.com.gh/wp-content/uploads/2024/04/PR-095-STANDARD-CHARTERED-BANK-PLC-ANNUAL-REPORT-AND-CONSOLIDATED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-2023-2.pdf,found,,
+scb_gh,2024,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-094-STANDARD-CHARTERED-BANK-PLC-SUMMARY-CONSOLIDATED-AND-SEPARATE-FINANCIAL-STATEMENTS-PREPARED-FROM-THE-AUDITED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-2024.pdf,to_check,,May be the press release cover page only
+scb_gh,2025,,,,missing,,
+sg_gh,2017,,,,missing,,
+sg_gh,2018,,,,missing,,2018 figures appear as comparatives in the 2019 statements
+sg_gh,2019,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2020/03/PR-092-SOGEGH-Audited-financial-statements-for-the-year-ended-31-December-2019..pdf,found,,Amounts in full GH¢ not GH¢'000
+sg_gh,2020,,,,missing,,
+sg_gh,2021,annual_report,gse,https://gse.com.gh/wp-content/uploads/2022/02/PR-052-SOCIETE-GENERALE-2021-ANNUAL-REPORT.pdf,found,,
+sg_gh,2022,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-138-SOCIETE-GENERAL-GHANA-PLC-2022-AUDITED-FINANCIAL-STATEMENTS.pdf,found,,Amounts in full GH¢ not GH¢'000
+sg_gh,2023,,,,missing,,2023 figures appear as comparatives in the 2024 report
+sg_gh,2024,annual_report,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-070-SOCIETE-GENERALE-GHANA-PLC-2024-ANNUAL-REPORT-AND-FINANCIAL-STATEMENTS-2.pdf,found,,Amounts in full GH¢ not GH¢'000
+sg_gh,2025,,,,missing,,
+calbank,2017,,,,missing,,
+calbank,2018,,,,missing,,2018 figures appear as comparatives in the 2019 report
+calbank,2019,annual_report,gse,https://gse.com.gh/wp-content/uploads/2020/06/CAL-2019-Annual-Report-May2020-Corrected.pdf,found,,
+calbank,2020,,,,missing,,
+calbank,2021,,,,missing,,2021 figures appear as comparatives in the 2022 summary
+calbank,2022,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2023/05/PR-129-CALBANK-SUMMARY-CONSOLIDATED-AND-SEPARATE-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-20222.pdf,found,,
+calbank,2023,,,,missing,,
+calbank,2024,,,,missing,,GSE press release PR-058/2025 exists; only its -1 cover page was found so far
+calbank,2025,,,,missing,,
+adb,2017,,,,missing,,
+adb,2018,,,,missing,,
+adb,2019,,,,missing,,
+adb,2020,,,,missing,,
+adb,2021,,,,missing,,
+adb,2022,,,,missing,,The GSE notice for 2022 is unaudited; look for the audited version
+adb,2023,,,,missing,,
+adb,2024,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/08/PR-333-AGRICULTURAL-DEVELOPMENT-BANK-PLC-SUMMARY-FINANCIAL-STATEMENTS-PREPARED-FROM-THE-AUDITED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-31-DECEMBER-20242-1.pdf,to_check,,Link listed on the GSE page; contents not yet confirmed
+adb,2025,,,,missing,,
+access_gh,2017,,,,missing,,
+access_gh,2018,annual_report,access_website,https://ghanaweb.accessbankplc.com/access/media/AnnualReport/Annual-Report-2018_Full-Ver_Secured.pdf?ext=.pdf,found,,Secured PDF; text extraction may be blocked
+access_gh,2019,summary_statements,access_website,https://ghanaweb.accessbankplc.com/access/media/FinancialStatement/2019-Full-Year-Financial-Statement-Final.pdf?ext=.pdf,found,,
+access_gh,2020,summary_statements,access_website,https://ghanaweb.accessbankplc.com/access/media/FinancialStatement/ACCESS_FULL-YEAR-FINANCIALS-2020_web.pdf?ext=.pdf,found,,
+access_gh,2021,summary_statements,access_website,https://ghanaweb.accessbankplc.com/access/media/FinancialStatement/ACCESS_FY-2021-FINANCIALS-ONLINE.pdf?ext=.pdf,found,,
+access_gh,2022,summary_statements,access_website,https://ghanaweb.accessbankplc.com/access/media/FinancialStatement/2022-ACCESS_FY-FINANCIALS_Digital_compressed.pdf?ext=.pdf,found,,
+access_gh,2023,summary_statements,access_website,https://www.ghana.accessbankplc.com/getattachment/ea1a10c3-8d11-49f0-90b1-c2f1b38a2e42/2023-ACCESS_FY-FINANCIALS_web.pdf.aspx?lang=en-US,found,,Link ends in .aspx but returns a PDF
+access_gh,2024,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-096-ACCESS-BANK-PLC-SUMMARY-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-20242.pdf,found,,
+access_gh,2025,annual_report,access_website,https://www.ghana.accessbankplc.com/access/media/AnnualReport/2025-Annual-Report.pdf?ext=.pdf,found,,
+republic_gh,2017,,,,missing,,
+republic_gh,2018,,,,missing,,
+republic_gh,2019,,,,missing,,
+republic_gh,2020,,,,missing,,
+republic_gh,2021,,,,missing,,
+republic_gh,2022,audited_statements,gse,https://gse.com.gh/wp-content/uploads/2025/03/PR-104-REPUBLIC-BANK-GHANA-PLC-AUDITED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-202211.pdf,to_check,,Link listed on the GSE page; contents not yet confirmed
+republic_gh,2023,annual_report,gse,https://gse.com.gh/wp-content/uploads/2024/08/PR-272-REPUBLIC-BANK-GHANA-PLC-2023-ANNUAL-REPORT-2.pdf,found,,Prepared under the ICAG hyperinflation directive; check comparability with other years
+republic_gh,2024,summary_statements,gse,https://gse.com.gh/wp-content/uploads/2025/02/PR-066-REPUBLIC-BANK-GHANA-PLC-SUMMARY-CONSOLIDATED-AND-SEPARATE-FINANCIAL-STATEMENTS-PREPARED-FROM-THE-AUDITED-FINANCIAL-STATEMENTS-FOR-THE-YEAR-ENDED-DECEMBER-31-2024.-1-1.pdf,to_check,,Ends in -1; may be the press release cover page only
+republic_gh,2025,,,,missing,,
+stanbic_gh,2017,annual_report,stanbic_website,https://www.stanbicbank.com.gh/static_file/ghana/Downloadable%20Files/Financials/2017/2017%20Annual%20Report.pdf,found,,
+stanbic_gh,2018,,,,missing,,
+stanbic_gh,2019,,,,missing,,2019 figures appear as comparatives in the 2020 summary
+stanbic_gh,2020,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/ghana/Downloadable%20Files/Financials/2020/2020%20Annual%20Financial%20Statement.pdf,found,,
+stanbic_gh,2021,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/ghana/Downloadable%20Files/Financials/2021/2021%20Annual%20Financial%20Statement.pdf,found,,
+stanbic_gh,2022,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/ghana/Downloadable%20Files/Financials/2022/2022%20Annual%20Financial%20Statement.pdf,found,,
+stanbic_gh,2023,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/ghana/Downloadable%20Files/Financials/2023/2023%20Annual%20Financial%20Statement.pdf,found,,
+stanbic_gh,2024,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/Ghana/Downloadable%20Files/Financials/2024/2024%20Annual%20Financial%20Statement.pdf,found,,
+stanbic_gh,2025,summary_statements,stanbic_website,https://www.stanbicbank.com.gh/static_file/Ghana/Downloadable%20Files/Financials/2026/2025%20Annual%20Financial%20Statement.pdf,found,,Filed under the 2026 folder on the website
+absa_gh,2017,,,,missing,,
+absa_gh,2018,,,,missing,,
+absa_gh,2019,,,,missing,,
+absa_gh,2020,,,,missing,,
+absa_gh,2021,,,,missing,,
+absa_gh,2022,,,,missing,,
+absa_gh,2023,,,,missing,,
+absa_gh,2024,,,,missing,,Searches return Absa Bank Limited (South Africa); that is a different bank. Check Absa Ghana's own website
+absa_gh,2025,,,,missing,,
